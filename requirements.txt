@@ -6,4 +6,5 @@ requests
 pydantic
 pandas
 streamlit
+plotly
 pytest
